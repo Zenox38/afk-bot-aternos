@@ -6,9 +6,9 @@
     "type": "offline"
   },
   "server": {
-    "ip": "example.aternos.me",
-    "port": 25565,
-    "version": "1.21.1"
+    "ip": "flamesawakens.aternos.me",
+    "port": 33008,
+    "version": "26.3"
   },
   "position": {
     "enabled": true,
@@ -19,7 +19,7 @@
   "utils": {
     "auto-auth": {
       "enabled": true,
-      "password": "Perzuu"
+      "password": "afkbot1234"
     },
     "anti-afk": {
       "enabled": true,
@@ -30,8 +30,7 @@
       "repeat": true,
       "repeat-delay": 500,
       "messages": [
-        "I'm a regular player",
-        "Subscribe to Perzaan Gaming!",
+        "Kya re apna kaam kar!",
         "I like to play Minecraft!"
       ]
     },
